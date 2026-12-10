@@ -1,0 +1,466 @@
+@import url('https://fonts.googleapis.com/css2?family=Isometra&display=swap');
+
+:root {
+    --vermelho-principal: #D92D3F;
+    --vermelho-escuro: #A91F32;
+    --branco: #FFF7ED;
+    --preto: #242424;
+    --verde: #4F6F52;
+    --cinza: #4B5563;
+    --cinza-claro: #D3D3D3;
+    --verde-claro: #DDEBD6;
+    --verde-medio: #A8C5A0;
+    --verde-escuro: #174D38;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 15vh 1fr 15vh 10vh;
+    grid-template-areas:
+        'h'
+        'm'
+        'f'
+        'n';
+    background-color: var(--branco);
+    z-index: 0;
+}
+
+nav {
+    grid-area: n;
+    display: flex;
+    height: 10vh;
+    width: 100%;
+    justify-content: space-around;
+    align-items: center;
+    position: sticky;
+    bottom: 0;
+    background-color: var(--branco);
+    border-top: 2px solid var(--branco);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    z-index: 1;
+}
+
+.navbar {
+    display: flex;
+    flex: 1;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    border-bottom: 4px solid transparent;
+    transition: border-color 0.3s;
+}
+
+.navbar a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: var(--cinza);
+    font-weight: bold;
+    font-size: 0.9rem;
+    width: 100%;
+    height: 100%;
+    gap: 2px;
+    transition: 0.2s;
+}
+
+.navbar i {
+    color: var(--vermelho-escuro);
+    font-size: 1.5rem;
+}
+
+.navbar:hover {
+    border-color: rgba(169, 31, 50, 0.4);
+}
+
+.navbar:hover a,
+.ativo a {
+    color: var(--vermelho-escuro);
+}
+
+.ativo,
+.ativo:hover {
+    border-color: var(--vermelho-escuro);
+}
+
+header {
+    grid-area: h;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2em;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--verde);
+    border-radius: 15px;
+    box-shadow: 0 2px 12px rgba(36, 36, 36, 0.08);
+}
+
+header span {
+    font-family: "Clarity City", sans-serif;
+    font-weight: 900;
+    color: var(--vermelho-escuro);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.t1 {font-size: 1em;}
+
+main {
+    grid-area: m;
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+}
+
+.banner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner img {
+    height: 100%;
+    max-width: 95%;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.categorias {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.card {
+    width: 95%;
+    height: 20vh;
+    display: flex;
+    align-items: center;
+    border: 1pt solid var(--cinza-claro);
+    border-radius: 20px;
+    font-family: "Asap Sharp", sans-serif;
+    padding: 3%;
+    box-shadow: 0 2px 12px rgba(36, 36, 36, 0.08);
+}
+
+.card img {
+    width: 36%;
+    height: 90%;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-left: 5px;
+}
+
+.coluna {
+    margin-left: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.t2 {
+    font-size: 114%;
+    font-weight: bold;
+    color: var(--verde);
+}
+
+.paragrafo {
+    margin-top: 8px;
+    margin-bottom: 8px;
+    color: var(--cinza);
+}
+
+.botao {
+    border: 2pt solid var(--vermelho-escuro);
+    width: 60%;
+    height: 4vh;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    border-radius: 13px;
+}
+
+.botao a {
+    color: var(--vermelho-escuro);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer {
+    grid-area: f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    font-family: "Asap Sharp", sans-serif;
+}
+
+.whatsapp {
+    display: flex;
+    flex-direction: column;
+    height: 90%;
+    width: 90%;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    background-color: var(--verde-claro);
+    text-decoration: none;
+}
+
+.texto1 {
+    color: var(--verde-escuro);
+    font-size: 110%;
+    font-weight: bold;
+}
+
+.texto1 i {
+    font-size: 120%;
+    margin-right: 10px;
+}
+
+.texto2 {
+    font-size: 100%;
+    color: var(--verde);
+}
+
+@media  (min-width: 768px){
+    header {
+        font-size: 3em;
+
+    }
+
+    .navbar a {
+        font-size: 1.15rem;
+        gap: 4px;
+    }
+
+    .navbar i {
+        font-size: 2rem;
+    }
+
+    main {
+        margin-top: 30px;
+    }
+
+    .categorias {
+        gap: 25px;
+    }
+
+    .banner {
+        width: 90%;
+    }
+
+    .banner img {
+        max-width: 100%;
+        width: 100%;
+        max-height: 300px;
+        border-radius: 15px;
+    }
+
+    .card {
+        width: 90%;
+        height: 22vh;
+        min-height: 190px;
+        padding: 20px;
+        border-radius: 25px;
+    }
+
+    .card img {
+        width: 35%;
+        height: 100%;
+        border-radius: 18px;
+        margin-left: 0;
+    }
+
+    .coluna {
+        margin-left: 25px;
+        flex: 1;
+    }
+
+    .t2 {
+        font-size: 1.6rem;
+    }
+
+    .paragrafo {
+        font-size: 1.15rem;
+        margin-top: 12px;
+        margin-bottom: 16px;
+        line-height: 1.4;
+    }
+
+    .botao {
+        width: 50%;
+        height: 48px;
+        border-radius: 15px;
+    }
+
+    .botao a {
+        font-size: 1.1rem;
+    }
+
+    footer {
+        margin-top: 30px;
+    }
+
+    .whatsapp {
+        width: 90%;
+        border-radius: 20px;
+        gap: 5px;
+    }
+
+    .texto1 {
+        font-size: 1.4rem;
+    }
+
+    .texto1 i {
+        font-size: 1.5rem;
+    }
+
+    .texto2 {
+        font-size: 1.15rem;
+    }
+}
+
+@media (min-width: 1025px) {
+    body {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 12vh 1fr;
+        grid-template-areas:
+            'h n'
+            'm m';
+    }
+
+    header {
+        justify-content: flex-start;
+        padding-left: 10%;
+        border-radius: 0;
+        box-shadow: none;
+        border-bottom: 1px solid var(--cinza-claro);
+    }
+
+    header p {
+        display: flex;
+        gap: 8px;
+        align-items: center;
+    }
+
+    nav {
+        position: static;
+        height: 12vh;
+        justify-content: flex-end;
+        padding-right: 10%;
+        gap: 25px;
+        border-top: none;
+        border-bottom: 1px solid var(--cinza-claro);
+        box-shadow: none;
+    }
+
+    .navbar {
+        flex: none;
+    }
+
+    .navbar a {
+        flex-direction: row;
+        gap: 8px;
+        font-size: 1.1rem;
+    }
+
+    main {
+        width: 80%;
+        margin: 30px auto;
+    }
+
+    .categorias {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 25px;
+        align-items: stretch;
+    }
+
+    .banner {
+        grid-column-start: 1;
+        grid-column-end: 4;
+        width: 100%;
+    }
+
+    .banner img {
+        width: 100%;
+        max-width: 100%;
+        height: 350px;
+    }
+
+    .card {
+        width: 100%;
+        height: auto;
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+        background-color: white;
+    }
+
+    .card img {
+        width: 100%;
+        height: 200px;
+        margin-left: 0;
+        margin-bottom: 15px;
+    }
+
+    .coluna {
+        margin-left: 0;
+        align-items: center;
+        justify-content: space-between;
+        height: 100%;
+        width: 100%;
+    }
+
+    .botao {
+        width: 70%;
+        height: 45px;
+        background-color: var(--vermelho-escuro);
+        margin-top: 10px;
+    }
+
+    .botao a {
+        color: var(--branco);
+        width: 100%;
+    }
+
+    footer {
+        position: fixed;
+        bottom: 25px;
+        right: 25px;
+        margin-top: 0;
+    }
+
+    .whatsapp {
+        width: 65px;
+        height: 65px;
+        border-radius: 50%;
+        background-color: #25D366;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        cursor: pointer;
+    }
+
+    .texto1 span,
+    .texto2 {
+        display: none;
+    }
+
+    .texto1 i {
+        color: white;
+        font-size: 2rem;
+        margin-right: 0;
+    }
+}

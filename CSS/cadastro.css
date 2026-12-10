@@ -1,0 +1,378 @@
+@import url('https://fonts.googleapis.com/css2?family=Isometra&display=swap');
+
+:root {
+    --vermelho-principal: #D92D3F;
+    --vermelho-escuro: #A91F32;
+    --branco: #FFF7ED;
+    --preto: #242424;
+    --verde: #4F6F52;
+    --cinza: #4B5563;
+    --cinza-claro: #D3D3D3;
+    --verde-claro: #DDEBD6;
+    --verde-medio: #A8C5A0;
+    --verde-escuro: #174D38;
+    --marrom: #5C4033;
+}
+
+* {
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+}
+
+body {
+    background-color: var(--branco);
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    background-image: url(../imagens/Background.jpg);
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Oswald", sans-serif;
+    background-color: var(--branco);
+    border-radius: 20px;
+}
+
+.cadastro {
+    width: 90%;
+    max-width: 420px;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.cabecalho {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.cabecalho h1 {
+    color: #99132B;
+    font-size: 26pt;
+}
+
+.cabecalho h2 {
+    color: #174D38;
+    font-size: 25pt;
+}
+
+.introducao {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.introducao h2 {
+    color: var(--verde-escuro);
+    margin-bottom: 5px;
+}
+
+.introducao p {
+    color: var(--marrom);
+    font-size: 10pt;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.campo label {
+    color: var(--verde-escuro);
+    font-size: 10pt;
+    font-weight: bold;
+}
+
+.campo input {
+    width: 100%;
+    padding: 9px;
+    border: 1pt solid var(--cinza-claro);
+    border-radius: 15px;
+    outline: none;
+}
+
+.campo input:focus {
+    border-color: var(--verde-escuro);
+}
+
+.termos {
+    display: flex;
+    align-items: flex-start;
+    gap: 6px;
+    font-size: 8pt;
+    color: #555;
+}
+
+.termos input {
+    margin-top: 2px;
+    accent-color: var(--vermelho-escuro);
+}
+
+.formulario button {
+    background-color: var(--vermelho-escuro);
+    color: var(--branco);
+    border: none;
+    padding: 12px;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.login {
+    text-align: center;
+    font-size: 9pt;
+    margin-top: 15px;
+}
+
+.login a {
+    color: var(--vermelho-escuro);
+    font-weight: bold;
+}
+
+.voltar {
+    display: flex;
+    justify-content: center;
+    font-size: 10pt;
+    margin-top: 10px;
+}
+
+.voltar a {
+    text-decoration: none;
+    color: var(--vermelho-escuro);
+    border-bottom: 1pt solid var(--vermelho-escuro);
+}
+
+.fundo {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s, visibility 0.3s;
+    z-index: 999;
+}
+
+.fundo.aberto {
+    opacity: 1;
+    visibility: visible;
+}
+
+.caixa {
+    background-color: var(--branco);
+    padding: 25px;
+    border-radius: 20px;
+    width: 85%;
+    max-width: 360px;
+    text-align: center;
+    border: 2px solid var(--verde);
+    transform: scale(0.9);
+    transition: transform 0.3s;
+}
+
+.aberto .caixa {
+    transform: scale(1);
+}
+
+.caixa h3 {
+    color: var(--verde-escuro);
+    margin-bottom: 18px;
+}
+
+.caixa button {
+    background-color: var(--vermelho-escuro);
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 12px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+@media  (min-width: 768px) {
+    body {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 30px 0;
+    }
+
+    .cabecalho {
+        margin-top: 0;
+        margin-bottom: 15px;
+    }
+
+    .cabecalho h1 {
+        font-size: 3.5rem;
+    }
+
+    .cabecalho h2 {
+        font-size: 3.2rem;
+    }
+
+    .cadastro {
+        width: 80%;
+        max-width: 620px;
+        padding: 35px 45px;
+    }
+
+    .introducao {
+        margin-bottom: 30px;
+    }
+
+    .introducao h2 {
+        font-size: 2rem;
+        margin-bottom: 8px;
+    }
+
+    .introducao p {
+        font-size: 1.2rem;
+    }
+
+    .formulario {
+        gap: 20px;
+    }
+
+    .campo {
+        gap: 8px;
+    }
+
+    .campo label {
+        font-size: 1.15rem;
+    }
+
+    .campo input {
+        padding: 15px 18px;
+        font-size: 1.1rem;
+        border-radius: 18px;
+    }
+
+    .termos {
+        align-items: center;
+        gap: 10px;
+        font-size: 1rem;
+        margin-top: 5px;
+    }
+
+    .termos input[type="checkbox"] {
+        width: 20px;
+        height: 20px;
+        margin-top: 0;
+        accent-color: var(--vermelho-escuro);
+    }
+
+    .formulario button {
+        padding: 16px;
+        font-size: 1.25rem;
+        border-radius: 25px;
+        margin-top: 10px;
+        transition: 0.2s;
+    }
+
+    .formulario button:hover {
+        background-color: var(--vermelho-principal);
+    }
+
+    .login {
+        font-size: 1.1rem;
+        margin-top: 25px;
+    }
+
+    .voltar {
+        font-size: 1.15rem;
+        margin-top: 15px;
+    }
+}
+
+@media (min-width: 1024px) {
+    body {
+        display: grid;
+        grid-template-columns: 1fr 1.3fr;
+        width: 850px;
+        min-height: auto;
+        margin: 40px auto;
+        background-color: white;
+        border-radius: 25px;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+        overflow: hidden;
+    }
+
+    .cabecalho {
+        background-color: var(--verde-escuro);
+        margin-top: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 40px;
+    }
+
+    .cabecalho h1 {
+        color: var(--vermelho-principal);
+        font-size: 3.5rem;
+    }
+
+    .cabecalho h2 {
+        color: var(--branco);
+        font-size: 2.5rem;
+    }
+
+    main {
+        padding: 35px 45px;
+    }
+
+    .cadastro {
+        width: 100%;
+        max-width: 100%;
+        padding: 0;
+    }
+
+    .introducao {
+        text-align: left;
+    }
+
+    .introducao h2 {
+        font-size: 1.8rem;
+    }
+
+    .introducao p {
+        font-size: 1rem;
+    }
+
+    .campo label {
+        font-size: 0.95rem;
+    }
+
+    .campo input {
+        padding: 12px;
+        font-size: 1rem;
+    }
+
+    .termos {
+        font-size: 0.9rem;
+        align-items: center;
+    }
+
+    .formulario button {
+        padding: 14px;
+        font-size: 1.1rem;
+    }
+
+    .login,
+    .voltar {
+        font-size: 0.95rem;
+    }
+}

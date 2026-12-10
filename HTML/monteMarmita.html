@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monte sua Marmita</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="../CSS/monteMarmita.css">
+</head>
+
+<body>
+
+    <header>
+
+        <h1>Monte sua Marmita</h1>
+
+    </header>
+
+    <nav aria-label="Menu principal">
+        <div class="navbar">
+
+            <a href="../index.html"><i class="bi bi-house-door-fill"></i>Início</a>
+
+        </div>
+
+        <div class="navbar">
+
+            <a href="refeicoes.html"><i class="bi bi-fork-knife"></i>Refeições</a>
+
+        </div>
+        
+        <div class="navbar">
+
+            <a href="cadastro.html"><i class="bi bi-person-fill"></i>Cadastro</a>
+
+        </div>
+
+        <div class="navbar">
+
+            <a href="sacola.html"><i class="bi bi-bag-fill"></i>Sacola</a>
+
+        </div>
+    </nav>
+
+    <main>
+        
+        <form class="montagem">
+
+            <fieldset class="bloco-opcao">
+
+                <legend>1. Escolha o Tamanho</legend>
+
+                <label>
+
+                    <input type="radio" name="tamanho" value="18.00" data-nome="Pequena (P)" checked> Pequena (P) <span class="preco-opcao">R$ 18,00</span>
+
+                </label>
+
+                <label>
+
+                    <input type="radio" name="tamanho" value="22.00" data-nome="Média (M)"> Média (M) <span class="preco-opcao">R$ 22,00</span></label>
+
+                <label>
+
+                    <input type="radio" name="tamanho" value="26.00" data-nome="Grande (G)"> Grande (G) <span class="preco-opcao">R$ 26,00</span>
+
+                </label>
+
+            </fieldset>
+
+            <fieldset class="bloco-opcao">
+
+                <legend>2. Escolha a Proteína</legend>
+                <label>
+
+                    <input type="radio" name="proteina" value="Frango Grelhado" checked> Frango Grelhado
+
+                </label>
+
+                <label>
+
+                    <input type="radio" name="proteina" value="Bife Acebolado"> Bife Acebolado
+
+                </label>
+
+                <label>
+
+                    <input type="radio" name="proteina" value="Calabresa Acebolada"> Calabresa Acebolada
+
+                </label>
+
+            </fieldset>
+
+            <fieldset class="bloco-opcao">
+
+                <legend>3. Acompanhamentos</legend>
+
+                <label>
+
+                    <input type="checkbox" name="acompanhamento" value="Arroz Branco" checked> Arroz Branco
+
+                </label>
+
+                <label>
+
+                    <input type="checkbox" name="acompanhamento" value="Feijão Carioca" checked> Feijão Carioca
+
+                </label>
+
+                <label>
+
+                    <input type="checkbox" name="acompanhamento" value="Purê de Batata"> Purê de Batata
+
+                </label>
+
+                <label>
+
+                    <input type="checkbox" name="acompanhamento" value="Batata Frita"> Batata Frita
+
+                </label>
+
+                <label>
+
+                    <input type="checkbox" name="acompanhamento" value="Salada"> Salada
+
+                </label>
+
+            </fieldset>
+
+            <div class="rodape-montagem">
+
+                <p>Valor: <strong>R$ <output id="preco">18,00</output></strong></p>
+
+                <button type="submit">Adicionar à Sacola +</button>
+
+            </div>
+
+        </form>
+
+    </main>
+
+    <dialog id="modal" class="caixa">
+        <h2>Marmita Pronta!</h2>
+        <p id="mensagem"></p>
+        <form method="dialog">
+            <button>OK</button>
+        </form>
+    </dialog>
+
+    <script src="../JS/menu.js"></script>
+    <script src="../JS/monte.js"></script>
+
+</body>
+
+</html>
